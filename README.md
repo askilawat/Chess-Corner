@@ -33,8 +33,8 @@
 <table>
   <tr>
     <td align="center" width="33%">
-      <img src="assets/screenshots/home.png" alt="Home Dashboard" width="220" /><br />
-      <sub><b>Home Dashboard</b></sub>
+      <img src="assets/screenshots/splash.png" alt="Chess Corner Splash" width="220" /><br />
+      <sub><b>Chess Corner</b></sub>
     </td>
     <td align="center" width="33%">
       <img src="assets/screenshots/resume.png" alt="Resume Current Game" width="220" /><br />
