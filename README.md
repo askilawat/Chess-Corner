@@ -34,18 +34,22 @@
   <tr>
     <td align="center" width="33%">
       <img src="assets/screenshots/home.png" alt="Home Dashboard" width="220" /><br />
-      <sub><b>Home &amp; Resume</b></sub>
+      <sub><b>Home Dashboard</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/screenshots/resume.png" alt="Resume Current Game" width="220" /><br />
+      <sub><b>Instant Resume</b></sub>
     </td>
     <td align="center" width="33%">
       <img src="assets/screenshots/gameplay.png" alt="Tactical Gameplay" width="220" /><br />
       <sub><b>Tactical Clarity</b></sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="33%">
       <img src="assets/screenshots/victory.png" alt="Victory Overlay" width="220" /><br />
       <sub><b>Checkmate Celebration</b></sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="33%">
       <img src="assets/screenshots/theme-emerald.png" alt="Emerald Board Theme" width="220" /><br />
       <sub><b>Emerald Palette</b></sub>
@@ -54,10 +58,14 @@
       <img src="assets/screenshots/theme-walnut.png" alt="Walnut Board Theme" width="220" /><br />
       <sub><b>Walnut Palette</b></sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="33%">
       <img src="assets/screenshots/theme-royal.png" alt="Royal Board Theme" width="220" /><br />
       <sub><b>Royal Palette</b></sub>
     </td>
+    <td></td>
+    <td></td>
   </tr>
 </table>
 
