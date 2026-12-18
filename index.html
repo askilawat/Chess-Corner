@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chess Corner — Clean, Offline Chess</title>
+  <meta name="description" content="Chess Corner is a clean, distraction-free offline chess app with AI difficulty levels, Pass & Play, built-in clocks, and 4 handcrafted board themes." />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #111a2e;
+      --surface-elevated: #17233b;
+      --border: rgba(148, 163, 184, 0.16);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --emerald: #10b981;
+      --indigo: #6366f1;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top left, rgba(16, 185, 129, 0.12), transparent 40%),
+                  radial-gradient(circle at bottom right, rgba(99, 102, 241, 0.14), transparent 40%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container { max-width: 1040px; margin: 0 auto; padding: 48px 24px; }
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 20px;
+      margin-bottom: 56px;
+    }
+    .icon {
+      width: 96px;
+      height: 96px;
+      border-radius: 24px;
+      box-shadow: 0 18px 40px rgba(16, 185, 129, 0.25);
+    }
+    h1 { font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 800; letter-spacing: -0.03em; }
+    .tagline { color: var(--muted); font-size: 1.15rem; max-width: 600px; }
+    .banner {
+      width: 100%;
+      max-width: 880px;
+      border-radius: 20px;
+      border: 1px solid var(--border);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+      margin-top: 12px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 18px;
+      margin-bottom: 64px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+    }
+    .card h3 { font-size: 1.05rem; margin-bottom: 8px; color: var(--emerald); }
+    .card p { font-size: 0.94rem; color: var(--muted); }
+    .section-title {
+      text-align: center;
+      font-size: 1.65rem;
+      font-weight: 700;
+      margin-bottom: 28px;
+    }
+    .shots {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+      margin-bottom: 64px;
+    }
+    .shot {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 10px;
+      text-align: center;
+    }
+    .shot img {
+      width: 100%;
+      border-radius: 14px;
+      display: block;
+    }
+    .shot span {
+      display: block;
+      margin-top: 10px;
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    footer {
+      text-align: center;
+      padding-top: 28px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    footer a { color: var(--emerald); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <img class="icon" src="assets/icon.png" alt="Chess Corner App Icon" />
+      <h1>Chess Corner</h1>
+      <p class="tagline">Clean, distraction-free offline chess. Challenge the AI or play Pass &amp; Play with built-in clocks and 4 handcrafted board themes.</p>
+      <img class="banner" src="assets/feature-graphic.png" alt="Chess Corner Feature Banner" />
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3>Play vs Computer</h3>
+        <p>Three AI difficulty levels (Easy, Medium, Hard) — play as White or Black anytime offline.</p>
+      </div>
+      <div class="card">
+        <h3>Pass &amp; Play</h3>
+        <p>Classic 2-player over-the-board chess on a single device with instant board flip and undo.</p>
+      </div>
+      <div class="card">
+        <h3>Built-In Clocks</h3>
+        <p>Play at your pace with Unlimited, 3+2, 5+0, and 10+0 time controls.</p>
+      </div>
+      <div class="card">
+        <h3>4 Board Themes</h3>
+        <p>Switch effortlessly between Emerald, Royal, Walnut, and Sunset palettes.</p>
+      </div>
+    </section>
+
+    <h2 class="section-title">Screenshots</h2>
+    <section class="shots">
+      <div class="shot">
+        <img src="assets/screenshots/home.png" alt="Home Dashboard" />
+        <span>Home &amp; Resume</span>
+      </div>
+      <div class="shot">
+        <img src="assets/screenshots/gameplay.png" alt="Gameplay" />
+        <span>Tactical Clarity</span>
+      </div>
+      <div class="shot">
+        <img src="assets/screenshots/victory.png" alt="Victory Overlay" />
+        <span>Checkmate Overlay</span>
+      </div>
+      <div class="shot">
+        <img src="assets/screenshots/theme-walnut.png" alt="Walnut Palette" />
+        <span>Walnut Theme</span>
+      </div>
+      <div class="shot">
+        <img src="assets/screenshots/theme-royal.png" alt="Royal Palette" />
+        <span>Royal Theme</span>
+      </div>
+    </section>
+
+    <footer>
+      <p>Chess Corner (<code>com.nextin.chesscorner</code>) · <a href="privacy-policy.html">Privacy Policy</a></p>
+    </footer>
+  </div>
+</body>
+</html>
